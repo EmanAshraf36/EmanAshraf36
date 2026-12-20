@@ -1,144 +1,152 @@
-<div align="center">
+<h1 align="center">Hi, I'm Eman Ashraf 👋</h1>
 
-<img  src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="html5" width="600" height="350" />
-
-
-</div>
-<h1 align="center">Hi , I'm Eman<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
-
-<div align="center">
-  <a href="https://github.com/EmanAshraf36"><img src="https://readme-typing-svg.herokuapp.com?font=Poppins&pause=1000&color=14F774&random=false&width=435&lines=Backend+Developer+%F0%9F%98%8A;Full+Stack+Developer+%F0%9F%98%81%20&center=true&width=500&height=50"></a>
-</div>
-
-<h3 align="center">
-I'm a Back End Developer based in Egypt 🙏, I am passionate about Python, coding, and web technologies ❤️. 
-	I like to Solve problems and explore different algorithms. It helps me learn a lot and grow as a developer and as a person.
-</h3>
- <br />
-<div align="center">
-<img src="https://user-images.githubusercontent.com/74038190/235224431-e8c8c12e-6826-47f1-89fb-2ddad83b3abf.gif" width="600" height="350" />
-</div>
-
-- 🔭 I’m currently learning and working on Django, DRF, FastAPI, flask and ReactJS.
-
-- 👯 I’m looking to collaborate on different Full-stack projects.
-
-
-- 📫 How to reach me **emanashraff7@gmail.com**
-
-- ⚡ Fun fact **I love solving jigsaw puzzles—great practice for debugging my code under pressure!**
-<div align ="center">
-<img src="https://user-images.githubusercontent.com/74038190/236119160-976a0405-caa7-470c-9356-16d43402ea0a.gif" width="600" height="350" />
-</div>
-  
-<div align="center">
-<h1 >Languages and Tools 💻</h1>
-
-<!-- Server-side -->
-<h3>Server-side</h3>
-
-![Python](https://img.shields.io/badge/python-3670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Django](https://img.shields.io/badge/django-092E20.svg?style=for-the-badge&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/flask-000000.svg?style=for-the-badge&logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/fastapi-009688.svg?style=for-the-badge&logo=fastapi&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-DC382D.svg?style=for-the-badge&logo=redis&logoColor=white)
-![Celery](https://img.shields.io/badge/celery-37814A.svg?style=for-the-badge&logo=celery&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20APIs-0A66C2.svg?style=for-the-badge&logo=fastapi&logoColor=white)
-
-<!-- Client-side -->
-<h3>Client-side</h3>
-
-![React](https://img.shields.io/badge/react-20232a.svg?style=for-the-badge&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/javascript-323330.svg?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![HTML5](https://img.shields.io/badge/html5-E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-1572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-8511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-
-<!-- Databases -->
-<h3>Databases</h3>
-
-![PostgreSQL](https://img.shields.io/badge/postgresql-316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![SQL](https://img.shields.io/badge/sql-074C1.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![MongoDB](https://img.shields.io/badge/mongodb-4ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-
-<!-- Software Engineering -->
-<h3>Software Engineering</h3>
-
-![Unit Testing](https://img.shields.io/badge/unit%20testing-0A0A0A.svg?style=for-the-badge&logo=pytest&logoColor=white)
-![OOP](https://img.shields.io/badge/OOP-2D2D2D.svg?style=for-the-badge&logoColor=white)
-![SOLID](https://img.shields.io/badge/SOLID-2D2D2D.svg?style=for-the-badge&logoColor=white)
-![Design Patterns](https://img.shields.io/badge/design%20patterns-2D2D2D.svg?style=for-the-badge&logoColor=white)
-![Clean Code](https://img.shields.io/badge/clean%20code-2D2D2D.svg?style=for-the-badge&logoColor=white)
-![Problem Solving](https://img.shields.io/badge/problem%20solving-2D2D2D.svg?style=for-the-badge&logoColor=white)
-
-<!-- CI/CD -->
-<h3>CI/CD</h3>
-
-![Docker](https://img.shields.io/badge/docker-0db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/kubernetes-326CE5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Jenkins](https://img.shields.io/badge/jenkins-D24939.svg?style=for-the-badge&logo=jenkins&logoColor=white)
-
-<!-- Cloud & IaC -->
-<h3>Cloud & IaC</h3>
-
-![AWS](https://img.shields.io/badge/aws-232F3E.svg?style=for-the-badge&logo=amazonaws&logoColor=white)
-![EC2](https://img.shields.io/badge/ec2-FF9900.svg?style=for-the-badge&logo=amazonaws&logoColor=white)
-![S3](https://img.shields.io/badge/s3-569A31.svg?style=for-the-badge&logo=amazonaws&logoColor=white)
-![RDS](https://img.shields.io/badge/rds-527FFF.svg?style=for-the-badge&logo=amazonaws&logoColor=white)
-
-<!-- Ops & Integrations -->
-<h3>System Administration & Operations</h3>
-
-![Linux](https://img.shields.io/badge/linux-FCC624.svg?style=for-the-badge&logo=linux&logoColor=black)
-![API Integration](https://img.shields.io/badge/API%20integration-0A66C2.svg?style=for-the-badge&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37.svg?style=for-the-badge&logo=postman&logoColor=white)
-![Swagger](https://img.shields.io/badge/swagger-85EA2D.svg?style=for-the-badge&logo=swagger&logoColor=black)
-
-<!-- Tools & Practices -->
-<h3>Tools & Practices</h3>
-
-![Git](https://img.shields.io/badge/git-fc6d26.svg?style=for-the-badge&logo=git&logoColor=white)
-![Agile](https://img.shields.io/badge/agile-0052CC.svg?style=for-the-badge&logo=atlassian&logoColor=white)
-![Scrum](https://img.shields.io/badge/scrum-0052CC.svg?style=for-the-badge&logo=atlassian&logoColor=white)
-![Jira](https://img.shields.io/badge/jira-0052CC.svg?style=for-the-badge&logo=jira&logoColor=white)
-
-<!-- Additional Experience -->
-<h3>Additional Experience</h3>
-
-![C#](https://img.shields.io/badge/c%23-512BD4.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.net-512BD4.svg?style=for-the-badge&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/asp.net%20core-512BD4.svg?style=for-the-badge&logo=dotnet&logoColor=white)
-
-<!-- Data Background -->
-<h3>Data Background</h3>
-
-![Pandas](https://img.shields.io/badge/pandas-150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/matplotlib-11557C.svg?style=for-the-badge&logo=python&logoColor=white)
-
-<br>
-<div align="center">
-<img src="https://user-images.githubusercontent.com/74038190/219923809-b86dc415-a0c2-4a38-bc88-ad6cf06395a8.gif" width="600" height="350" />
-</div>
-
-<h1 align="center">Let's Connect</h1>
 <p align="center">
-  <!-- <a href=""><img src="https://img.icons8.com/bubbles/50/000000/web.png" alt="Website"/></a> -->
-	<a href="mailto:emanashraff7@gmail.com"><img src="https://img.icons8.com/bubbles/50/000000/gmail.png" title='Gmail' alt="Gmail"/></a>
-	<a href="https://github.com/emanashraf36"><img src="https://img.icons8.com/bubbles/50/000000/github.png" title='GitHub' alt="GitHub"/></a>
-	<a href="https://in.linkedin.com/in/Emanashraf36"><img src="https://img.icons8.com/bubbles/50/000000/linkedin.png" title='LinkedIn' alt="LinkedIn"/></a>
+  <a href="https://github.com/EmanAshraf36">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=500&pause=1000&color=2F81F7&center=true&vCenter=true&width=520&height=45&lines=Java+Enterprise+Developer;Backend+Software+Engineer;Spring+Boot+%7C+Jakarta+EE+%7C+REST+APIs" alt="Typing SVG" />
+  </a>
 </p>
-<div align="center">
-<img src="https://user-images.githubusercontent.com/74038190/221352975-94759904-aa4c-4032-a8ab-b546efb9c478.gif" width="600" height="350" />
-</div>
 
-<br>
-<div  align="center" >
-  <img loading="lazy" src="https://github-readme-streak-stats.herokuapp.com/?user=EmanAshraf36&theme=blue_navy&hide_border=false" /><br/><br/>
-</div>
-	
-![snake gif](https://github.com/ChaitanyaLonarkar/ChaitanyaLonarkar/blob/output/github-contribution-grid-snake-dark.svg)
-</div>
+<p align="center">
+  <a href="https://emanashraf36.github.io"><img src="https://img.shields.io/badge/Portfolio-2F81F7?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/emanashraf36"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://leetcode.com/u/EmanAshraf"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+  <a href="mailto:emanashraf7@outlook.com"><img src="https://img.shields.io/badge/Email-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/Location-New_Cairo,_Egypt-2D2D2D?style=flat-square&logo=googlemaps&logoColor=white" alt="Location: New Cairo, Egypt"/>
+</p>
 
+---
 
+## About Me
+
+I'm a **Backend Software Engineer** specializing in **Java enterprise development**, with experience building RESTful APIs and data pipelines across fintech, automotive, and sustainability domains. I care about OOP, SOLID principles, secure data access, and clean, layered architecture.
+
+- 💼 Currently a **Java Development Intern at _VOIS (Vodafone Intelligent Solutions)**, working with Core Java, Spring Boot, and REST APIs
+- 🎓 B.Sc. in Computer Science, Helwan University
+- 🧩 I enjoy problem solving. Find me on [LeetCode](https://leetcode.com/u/EmanAshraf)
+
+---
+
+## Experience
+
+| Role | Organization | Period |
+|---|---|---|
+| Java Development Intern | _VOIS (Vodafone Intelligent Solutions) | Nov 2026 – Present |
+| Enterprise Java Developer | NTI HireReady (Digital Egypt Youth) | Jul 2026 – Oct 2026 |
+| Full-Stack Development Program | ITI | Jul 2025 – Jan 2026 |
+| Data Scientist Intern | Banque Misr | Aug 2023 – Sep 2023 |
+| Data Scientist | ContactCars.com | Sep 2022 – Jul 2023 |
+
+---
+
+## Featured Projects
+
+**NileTel Self-Care: Telecom BSS Platform** · *NTI final project*
+<br/>
+Telecom self-care platform built by a team of four: a Jakarta EE BSS core, a Spring Boot self-care API, and a web front end. I owned the environment setup, session-based access control with a Servlet Filter, and the subscriber recharge REST endpoint.
+<br/>
+`Java` `Jakarta EE` `Servlets` `Spring Boot` `JDBC`
+
+**E-Commerce Web Application** · *Java Servlets & JSP*
+<br/>
+Role-based (admin/customer) e-commerce app built by a team of five. I owned authentication, session management, Servlet Filter access control, and admin customer management on PostgreSQL with injection-safe PreparedStatements.
+<br/>
+`Java` `Servlets` `JSP` `JDBC` `PostgreSQL` `Tomcat`
+
+**Library Management System** · *JPA & Hibernate*
+<br/>
+Library domain model with one-to-many and many-to-many relationships, SINGLE_TABLE inheritance, and LAZY fetching. Includes JPQL, Criteria API and HQL queries, with JOIN FETCH to avoid N+1 queries.
+<br/>
+`Java 17` `JPA` `Hibernate 7` `H2` `Maven`
+
+**Employee Management System** · *Spring Core*
+<br/>
+Layered app on plain Spring using Java config, the different injection styles, `@Primary`/`@Qualifier`, profiles to swap in-memory and file-backed repositories, and `ObjectProvider` for prototype beans.
+<br/>
+`Java 17` `Spring Framework 6` `Maven`
+
+**GreenBite: AI-Powered Sustainability Platform**
+<br/>
+Backend services and REST APIs with a layered architecture: authentication, business logic, and PostgreSQL persistence. Integrates the OpenAI API with a Redis caching layer keyed on ingredient sets.
+<br/>
+`Django` `DRF` `Redis` `Celery` `PostgreSQL` `React` `OpenAI API`
+
+**Also built:** Personal Portfolio (React) · Django Blog Application · Market Management System (ASP.NET Core MVC, Clean Architecture)
+
+---
+
+## Tech Stack
+
+**Java & Enterprise**
+<br/>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring](https://img.shields.io/badge/Spring_MVC_%2F_Data_JPA-6DB33F?style=flat-square&logo=spring&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
+![Jakarta EE](https://img.shields.io/badge/Jakarta_EE-F7931E?style=flat-square&logo=eclipseide&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
+![Tomcat](https://img.shields.io/badge/Tomcat-F8DC75?style=flat-square&logo=apachetomcat&logoColor=black)
+![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white)
+
+**Python Backend**
+<br/>
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![DRF](https://img.shields.io/badge/DRF-A30000?style=flat-square&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+
+**Frontend**
+<br/>
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+
+**Databases**
+<br/>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**DevOps & Cloud**
+<br/>
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS_(EC2,_S3,_RDS)-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+**Tools**
+<br/>
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+
+**Also experienced with**
+<br/>
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
+
+**Practices:** RESTful API design · OOP · SOLID · Design Patterns (Strategy, Decorator) · Clean Code · Unit Testing · Agile / Scrum
+
+---
+
+## GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=EmanAshraf36&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmanAshraf36/EmanAshraf36/output/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/EmanAshraf36/EmanAshraf36/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" />
+  </picture>
+</p>

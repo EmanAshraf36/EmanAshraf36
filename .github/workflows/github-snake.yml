@@ -6,9 +6,9 @@ on:
   workflow_dispatch:
   # run on every push on the master/main branch
   push: { branches: ["master", "main"] } 
+permissions:
+  contents: write
 jobs:
-  permissions:
-    contents: write
   generate:
     runs-on: ubuntu-latest
     timeout-minutes: 10
